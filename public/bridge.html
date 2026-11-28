@@ -21,8 +21,11 @@
     <input id="base-url" type="url" placeholder="https://apiscribe.example.com" autocomplete="url" />
     <label for="token">Bridge token</label>
     <input id="token" type="password" autocomplete="off" />
+    <label for="profile-label">Browser profile label (optional)</label>
+    <input id="profile-label" type="text" maxlength="80" placeholder="e.g. Edge · Work" autocomplete="off" />
     <button id="connect">Connect</button>
     <button id="disconnect" disabled>Disconnect</button>
+    <p id="instance-id" class="muted"></p>
     <p id="status">Disconnected</p>
     <script src="bridge.js" defer></script>
   </body>
